@@ -1,8 +1,21 @@
-# E-commerce de Ping-Pong "Tommeces"  
+# Tommeces · Loja de tênis de mesa
 
-🔹 **Site de vendas de artigos para tênis de mesa**  
-🔹 Projeto desenvolvido para [Criação de Sites].  
+Interface de e-commerce dedicada a artigos de tênis de mesa.
 
-## Tecnologias  
-- HTML5  
-- CSS3 (Flexbox, Grid, Media Queries)  
+## Páginas
+
+O projeto reúne páginas de catálogo, detalhes de produtos, login e finalização.
+
+## Tecnologias
+
+HTML5 e CSS3, com Flexbox, Grid e consultas de mídia.
+
+## Executar localmente
+
+Abra `index.html` no navegador ou utilize um servidor local de arquivos estáticos.
+
+## Demonstração
+
+[Loja na Vercel](https://ecommerce-pingpong.vercel.app)
+
+
